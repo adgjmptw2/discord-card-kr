@@ -1,0 +1,14 @@
+{
+  "name": "minebot-card",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Discord link previews for Korean sites (DCInside, Naver Blog, CHZZK, SOOP, Instiz) as one Cloudflare Worker.",
+  "scripts": {
+    "test": "node --test \"test/*.test.js\"",
+    "try": "node scripts/try.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

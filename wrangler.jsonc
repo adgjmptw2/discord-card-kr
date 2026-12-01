@@ -1,0 +1,22 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "linkcard",
+  "main": "src/worker.js",
+  "compatibility_date": "2026-11-01",
+  "workers_dev": false,
+  "routes": [{ "pattern": "minebot.org", "custom_domain": true }],
+  "vars": {
+    // 카드 맨 아래에 보이는 이름
+    "BRAND": "card",
+    // 사이트에 보내는 User-Agent에 붙는 연락처
+    "HOME_URL": "https://minebot.org",
+    // minebot.org 첫 화면이 보내는 곳
+    "GITHUB_URL": "https://github.com/adgjmptw2"
+  },
+  // 요청 제한: 한 곳에서 1분에 60장, 한 사이트를 1분에 120번까지 새로 읽는다(저장된 카드는 세지 않음)
+  "ratelimits": [
+    { "name": "CLIENT_LIMIT", "namespace_id": "1001", "simple": { "limit": 60, "period": 60 } },
+    { "name": "SITE_LIMIT", "namespace_id": "1002", "simple": { "limit": 120, "period": 60 } }
+  ],
+  "observability": { "enabled": true }
+}
