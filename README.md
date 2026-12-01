@@ -8,8 +8,7 @@ https://gall.dcinside.com/mgallery/board/view/?id=bser&no=12071526
 → https://minebot.org/gall.dcinside.com/mgallery/board/view/?id=bser&no=12071526
 ```
 
-<!-- 캡처: docs/images/dc.png (왼쪽 원래 링크, 오른쪽 minebot.org) -->
-![디시 링크 전/후](docs/images/dc.png)
+![디시 링크: 원래 링크는 미리보기 없음, minebot.org 링크는 카드](docs/images/dc.png)
 
 링크를 누른 사람은 바로 원래 페이지로 갑니다. 카드는 디스코드 미리보기에만 쓰입니다.
 
@@ -23,9 +22,7 @@ https://gall.dcinside.com/mgallery/board/view/?id=bser&no=12071526
 | SOOP (아프리카TV 옛 주소 포함) | 작은 그림 | 🔴 LIVE · 카테고리 · 방송 화면, 꺼져 있으면 ⚫ 오프라인 |
 | 인스티즈 | 제목이 큰따옴표에서 잘림, 작은 그림 | 제목 전체 · 게시판 · 본문 첫 줄 · 그림 · 조회 · 댓글 |
 
-<!-- 캡처: docs/images/blog.png, docs/images/chzzk.png -->
-![네이버 블로그](docs/images/blog.png)
-![치지직](docs/images/chzzk.png)
+![네이버 블로그: 맛집 글은 가게 이름·주소와 지도 보기 버튼까지](docs/images/blog.png)
 
 카드를 못 만들 때(삭제된 글, 사이트가 막을 때 등)는 디스코드를 원래 링크로 보내서 원래 미리보기가 나옵니다.
 `minebot.org/` 를 붙여서 원래보다 못하게 나오는 일은 없습니다.
