@@ -130,7 +130,7 @@ export async function handle(request, env = {}, { fetchImpl = fetch, cache = glo
   if (url.pathname === '/robots.txt') return new Response('User-agent: *\nAllow: /\n', { headers: { 'content-type': 'text/plain' } })
   // 첫 화면은 GitHub(README가 사용법)으로
   if (url.pathname === '/' || url.pathname === '') {
-    return new Response(null, { status: 302, headers: { location: env.GITHUB_URL || 'https://github.com/adgjmptw2', 'cache-control': 'public, max-age=300' } })
+    return new Response(null, { status: 302, headers: { location: env.GITHUB_URL || 'https://github.com/adgjmptw2/discord-card-kr', 'cache-control': 'public, max-age=300' } })
   }
   const target = targetOf(url)
   const found = target && SITES.map((site) => ({ site, m: site.match(target) })).find((x) => x.m)

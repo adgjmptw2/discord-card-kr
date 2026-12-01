@@ -11,7 +11,7 @@
     // 사이트에 보내는 User-Agent에 붙는 연락처
     "HOME_URL": "https://minebot.org",
     // minebot.org 첫 화면이 보내는 곳
-    "GITHUB_URL": "https://github.com/adgjmptw2"
+    "GITHUB_URL": "https://github.com/adgjmptw2/discord-card-kr"
   },
   // 요청 제한: 한 곳에서 1분에 60장, 한 사이트를 1분에 120번까지 새로 읽는다(저장된 카드는 세지 않음)
   "ratelimits": [
